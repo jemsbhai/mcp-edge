@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jemsbhai/mcp-edge",
+  "description": "Extend MCP to edge and IoT devices: bridging gateway, MCP-Lite server and device taxonomy.",
+  "repository": {
+    "url": "https://github.com/jemsbhai/mcp-edge",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-edge",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "runtimeArguments": [
+        {
+          "type": "named",
+          "name": "--from",
+          "value": "mcp-edge==0.2.0"
+        },
+        {
+          "type": "positional",
+          "value": "mcp-edge"
+        },
+        {
+          "type": "positional",
+          "value": "run"
+        },
+        {
+          "type": "positional",
+          "value": "--demo"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

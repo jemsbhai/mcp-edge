@@ -127,3 +127,5 @@ ruff check .
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<!-- mcp-name: io.github.jemsbhai/mcp-edge -->
